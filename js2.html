@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js2</title>
+    <style>
+         button{
+            width: 130px;
+            height: 50px;
+            background-color: rgb(0, 163, 163);
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <button id="btn_saludar">saludar</button>
+    <button id="btn_hola">saludar</button>
+    <p id="saludo">hola</p>
+
+    
+    <script>
+        const boton = document.getElementById("btn_saludar");
+        const saludo=document.getElementById("saludo");
+        const boton_hola =document.getElementById("btn_hola");
+
+        boton.addEventListener("click",function(){
+            alert /*alert("hola soy lautaro"); */
+            saludo.textContent="hola";
+        })
+        boton_hola.addEventListener("click",function(){
+            saludo.textContent="chau"
+        })
+
+
+    </script>
+    
+</body>
+
+</html>
